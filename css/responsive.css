@@ -1,0 +1,105 @@
+/* ========================================
+   Responsive Design — Media Queries
+   ======================================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .sidebar-overlay {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: var(--space-lg);
+    padding-top: calc(var(--space-lg) + 50px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .dashboard-header {
+    padding: var(--space-xl) var(--space-md);
+  }
+
+  .dashboard-header h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .dashboard-content {
+    padding: var(--space-md);
+  }
+
+  .progress-overview {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-lg);
+  }
+
+  .chapter-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .main-content {
+    padding: var(--space-md);
+    padding-top: calc(var(--space-md) + 50px);
+  }
+
+  .content-body h1 {
+    font-size: var(--font-size-2xl);
+  }
+
+  .tryit-body {
+    flex-direction: column;
+  }
+
+  .tryit-editor {
+    min-height: 150px;
+  }
+
+  .lesson-nav {
+    flex-direction: column;
+  }
+
+  .lesson-nav-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+
+  .dashboard-header h1 {
+    font-size: var(--font-size-xl);
+  }
+
+  .chapter-card {
+    padding: var(--space-md);
+  }
+
+  .chapter-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .quiz-option {
+    padding: var(--space-sm) var(--space-md);
+  }
+}

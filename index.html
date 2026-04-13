@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop: Belajar Web Development</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <h1>Belajar Web Development</h1>
+      <p>Panduan interaktif step-by-step untuk menjadi web developer dari nol</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="dashboard-content">
+      <!-- Progress Overview -->
+      <section class="progress-overview" id="progress-overview">
+        <div class="progress-circle">
+          <svg viewBox="0 0 100 100">
+            <circle class="bg" cx="50" cy="50" r="40"></circle>
+            <circle class="fill" cx="50" cy="50" r="40" id="progress-ring"></circle>
+          </svg>
+          <span class="label" id="progress-percent">0%</span>
+        </div>
+        <div class="progress-info">
+          <h2>Progress Belajar</h2>
+          <p id="progress-detail">Mulai perjalananmu menjadi web developer!</p>
+          <a href="#" class="btn btn-primary btn-lg" id="continue-btn" style="display:none;">
+            Lanjutkan Belajar &rarr;
+          </a>
+          <a href="chapters/chapter.html#01-pengenalan-html" class="btn btn-primary btn-lg" id="start-btn">
+            Mulai Belajar &rarr;
+          </a>
+        </div>
+      </section>
+
+      <!-- Chapter Grid -->
+      <h2 class="section-title">Materi Pembelajaran</h2>
+      <div class="chapter-grid" id="chapter-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+      <p>Workshop: Belajar Web Development &mdash; Dibuat untuk belajar dari nol</p>
+      <button onclick="if(confirm('Yakin ingin menghapus semua progress?')) { localStorage.removeItem('workshop_progress'); location.reload(); }">
+        Reset Progress
+      </button>
+    </footer>
+  </div>
+
+  <script src="js/progress.js"></script>
+  <script src="js/chapters.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
